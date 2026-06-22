@@ -2,7 +2,7 @@
     "name": "Elixir DevContainer",
     "image": "elixir:1.14", 
     "features": {
-      "ghcr.io/devcontainers/features/node:1": {}
+      "ghcr.io/devcontainers/features/node:2": {}
     },
     "customizations": {
       "vscode": {
